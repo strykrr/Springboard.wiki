@@ -1,5 +1,5 @@
-## # **Project 1**
-### ## Housing Affordability Data System (HADS)
+## Project 1
+### Housing Affordability Data System (HADS)
 https://catalog.data.gov/dataset/housing-affordability-data-system-hads
 The Housing Affordability Data System (HADS) categorizes housing units by affordability and households by income with respect to the Adjusted Median Income, Fair Market Rent (FMR), and poverty income.The dataset gives the community of housing analysts the opportunity to use a consistent set of affordability measures.
 
