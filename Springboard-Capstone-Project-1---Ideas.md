@@ -4,7 +4,7 @@ https://catalog.data.gov/dataset/housing-affordability-data-system-hads
 
 **Project 2**
 Human Resources AnalyticsWhy are our best and most experienced employees leaving prematurely?
-[https://www.kaggle.com/ludobenistant/hr-analytics](https://www.kaggle.com/ludobenistant/hr-analytics)
+https://www.kaggle.com/ludobenistant/hr-analytics
 
 **Project 3**
 World University RankingsInvestigate the best universities in the world
