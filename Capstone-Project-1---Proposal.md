@@ -10,8 +10,11 @@ German Credit data consists of profile information of applicants available at ht
 
 ### In brief, outline your approach to solving this problem (knowing that this might change later).
 Below steps outline the approach involved in solving the problem
+
 1)cleaning up of the data in a useful format for further analysis.
+
 2)Exploratory Data analysis to get a high level understanding  of the dataset in hand.
+
 3)Apply various Machine Learning algorithms to unearth high value insights and predictions.
 
 ### What are your deliverables? Typically, this would include code, along with a paper and/or a slide deck.
